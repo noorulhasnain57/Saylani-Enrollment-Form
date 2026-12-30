@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saylani IT Training — Enrollment Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">Saylani <span>IT Training</span></a>
+    <a class="official-link" href="https://www.saylaniit.com/enroll">
+      Official enrollment page ↗
+    </a>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <span class="demo-label">PRACTICE DEMO — NOT AN OFFICIAL FORM</span>
+      <h1>Student Enrollment</h1>
+      <p>Fill in the details below to preview a training-program application.</p>
+    </section>
+
+    <form id="enrollmentForm">
+      <section class="form-section">
+        <h2>Course details</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="country">Country <span>*</span></label>
+            <select id="country" required>
+              <option value="">Select country</option>
+              <option>Pakistan</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="city">City <span>*</span></label>
+            <select id="city" required>
+              <option value="">Select city</option>
+              <option>Karachi</option>
+              <option>Lahore</option>
+              <option>Islamabad</option>
+              <option>Faisalabad</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="course">Course <span>*</span></label>
+            <select id="course" required>
+              <option value="">Select course</option>
+              <option>Web Development</option>
+              <option>Artificial Intelligence</option>
+              <option>Graphic Design</option>
+              <option>Digital Marketing</option>
+              <option>Cloud Computing</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="campus">Campus</label>
+            <select id="campus">
+              <option value="">Select campus</option>
+              <option>Main Campus</option>
+              <option>City Campus</option>
+              <option>Online</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="classPreference">Class preference <span>*</span></label>
+            <select id="classPreference" required>
+              <option value="">Select preference</option>
+              <option>Morning</option>
+              <option>Afternoon</option>
+              <option>Evening</option>
+              <option>Online</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="gender">Gender <span>*</span></label>
+            <select id="gender" required>
+              <option value="">Select gender</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Personal information</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full name <span>*</span></label>
+            <input id="fullName" type="text" placeholder="Enter your name" required>
+          </div>
+
+          <div class="field">
+            <label for="fatherName">Father or guardian name <span>*</span></label>
+            <input id="fatherName" type="text" placeholder="Enter name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span>*</span></label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number <span>*</span></label>
+            <input id="phone" type="tel" placeholder="03XX-XXXXXXX" required>
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of birth <span>*</span></label>
+            <input id="dob" type="date" required>
+          </div>
+
+          <div class="field full-width">
+            <label for="address">Address <span>*</span></label>
+            <textarea id="address" rows="3" maxlength="220"
+                      placeholder="Enter your address" required></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Education and other details</h2>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="qualification">Last qualification <span>*</span></label>
+            <select id="qualification" required>
+              <option value="">Select qualification</option>
+              <option>Middle</option>
+              <option>Matric</option>
+              <option>Intermediate</option>
+              <option>Bachelor's</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="computerSkill">Computer proficiency <span>*</span></label>
+            <select id="computerSkill" required>
+              <option value="">Select level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="laptop">Do you have a laptop? <span>*</span></label>
+            <select id="laptop" required>
+              <option value="">Select answer</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="picture">Profile picture (optional)</label>
+            <input id="picture" type="file" accept=".jpg,.jpeg,.png">
+            <small>Demo only: JPG or PNG, up to 1 MB.</small>
+          </div>
+        </div>
+      </section>
+
+      <label class="agreement">
+        <input id="agree" type="checkbox" required>
+        <span>I confirm that the details in this practice form are accurate.</span>
+      </label>
+
+      <button class="submit-button" type="submit">Submit demo form</button>
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    Practice project only · No information is sent or stored
+  </footer>
+</body>
+</html>
